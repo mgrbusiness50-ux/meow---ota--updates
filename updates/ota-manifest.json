@@ -1,11 +1,11 @@
 {
-  "version": "1.2.18",
-  "buildNumber": 20,
-  "bundleUrl": "https://mgrbusiness50-ux.github.io/meow---ota--updates/updates/bundles/1.2.18-b20-production/bundle.zip",
-  "checksum": "809471aa4a83855c047cd2691e625ae46f27cb65efa8999b1b69e1987d69a05e",
+  "version": "1.2.19",
+  "buildNumber": 21,
+  "bundleUrl": "https://mgrbusiness50-ux.github.io/meow---ota--updates/updates/bundles/1.2.19-b21-production/bundle.zip",
+  "checksum": "6ee4a4a3d14f8f501329b4a94b1d12ddc6f3c861fcddc4473dfff661993093cc",
   "minNativeVersion": "1.2.0",
   "channel": "production",
   "releaseNotes": "تحديث تجربة المحادثة والطلبات الذكية وتحسين الأداء والاستقرار.",
-  "mandatory": false,
-  "publishedAt": "2026-12-02T14:02:23Z"
+  "mandatory": true,
+  "publishedAt": "2026-12-02T14:06:35Z"
 }
