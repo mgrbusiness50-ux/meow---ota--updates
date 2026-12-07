@@ -3,8 +3,8 @@
   "latestBuildNumber": 3,
   "minSupportedVersion": "1.2.0",
   "apkUrl": "https://github.com/mgrbusiness50-ux/Meow/releases/download/v1.2.1-b3/meow-v1.2.1-b3-release.apk",
-  "sha256": "42cc7d789eea03700a850419e24b230ffef6b3e87333152a44bc51134a2a1da6",
+  "sha256": "0a2d215ad4cf2645d29ec5a8034f8868e4e15bd8f8e14b663477c02d466f0a7e",
   "releaseNotes": "تحديث تجربة المحادثة والطلبات الذكية وتحسين الأداء والاستقرار.",
-  "mandatory": true,
-  "publishedAt": "2026-12-07T14:27:31Z"
+  "mandatory": false,
+  "publishedAt": "2026-12-07T21:55:20Z"
 }
